@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Studio | Photoshop & Animation Centre</title>
+    <meta name="description" content="Aura Studio is a premier Photoshop & Animation Centre offering high-end photo manipulation, 2D/3D character animation, VFX, and motion graphics. Book your creative package today.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons for modern aesthetic -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo-brand" id="nav-logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <span class="logo-text">AURA<span>STUDIO</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" id="link-home">Home</a>
+                <a href="#packages" class="nav-link" id="link-packages">Packages</a>
+                <a href="#works" class="nav-link" id="link-works">Previous Works</a>
+                <a href="#booking" class="nav-link btn-nav-booking" id="link-booking-btn">Book Now</a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-blobs">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge" id="hero-badge">
+                    <span class="badge-icon"><i class="fa-solid fa-sparkles"></i></span>
+                    <span class="badge-text">Photoshop & Animation Excellence</span>
+                </div>
+                <h1 class="hero-title" id="hero-title">
+                    Transforming Pixels Into <span class="highlight">Poetry</span>
+                </h1>
+                <p class="hero-description" id="hero-description">
+                    We craft jaw-dropping visuals, surreal photo manipulations, and fluid animations that bring your wildest imaginations to life.
+                </p>
+                <div class="hero-actions" id="hero-actions">
+                    <a href="#booking" class="btn-primary" id="btn-hero-booking">
+                        <i class="fa-regular fa-calendar-check"></i> Book Session
+                    </a>
+                    <a href="#works" class="btn-secondary" id="btn-hero-works">
+                        Explore Works <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual" id="hero-visual">
+                <div class="visual-card-wrapper">
+                    <div class="visual-main-card">
+                        <div class="canvas-grid"></div>
+                        <img src="file:///C:/Users/Darshan%20N/.gemini/antigravity-ide/brain/ada7c928-94ed-45b1-b506-cce187f350f9/photoshop_sample_1781766434254.png" alt="Featured Photoshop Art" class="visual-img">
+                        <div class="floating-panel p1">
+                            <i class="fa-solid fa-pen-nib"></i>
+                            <div>
+                                <h4>Vector Design</h4>
+                                <span>100% Precise Paths</span>
+                            </div>
+                        </div>
+                        <div class="floating-panel p2">
+                            <i class="fa-solid fa-film"></i>
+                            <div>
+                                <h4>30 FPS Render</h4>
+                                <span>Smooth Animation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#packages"><i class="fa-solid fa-mouse"></i> Scroll Down</a>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Services & Pricing</span>
+                <h2 class="section-title">Tailored Creative Packages</h2>
+                <p class="section-desc">Select the perfect plan for your project. From quick photo retouching to full-scale cinematic animation production.</p>
+            </div>
+            
+            <div class="packages-grid">
+                <!-- Package 1: Photoshop Starter -->
+                <div class="package-card" id="pkg-starter">
+                    <div class="pkg-header">
+                        <div class="pkg-icon-box"><i class="fa-solid fa-camera-retro"></i></div>
+                        <h3 class="pkg-name">Creative Photo Starter</h3>
+                        <div class="pkg-price">$149<span>/ project</span></div>
+                    </div>
+                    <div class="pkg-body">
+                        <ul class="pkg-features">
+                            <li><i class="fa-solid fa-circle-check"></i> High-End Photo Retouching</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Color Grading & Restoration</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Standard Background Removal</li>
+                            <li><i class="fa-solid fa-circle-check"></i> 3 Revisions Included</li>
+                            <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Advanced Surreal Manipulation</li>
+                            <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> Animated Motion Overlays</li>
+                        </ul>
+                    </div>
+                    <div class="pkg-footer">
+                        <button class="btn-pkg-select" data-package="Photoshop Starter" id="btn-select-starter">Select Package</button>
+                    </div>
+                </div>
+
+                <!-- Package 2: Animator Pro (Popular) -->
+                <div class="package-card popular" id="pkg-pro">
+                    <div class="popular-ribbon">Best Value</div>
+                    <div class="pkg-header">
+                        <div class="pkg-icon-box"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3 class="pkg-name">Motion & Animator Pro</h3>
+                        <div class="pkg-price">$399<span>/ project</span></div>
+                    </div>
+                    <div class="pkg-body">
+                        <ul class="pkg-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Complex Surreal Photo Manipulation</li>
+                            <li><i class="fa-solid fa-circle-check"></i> 2D Character Animation (Up to 15s)</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Fluid Motion Graphics</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Commercial Use License</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Source Files Included</li>
+                            <li class="disabled"><i class="fa-solid fa-circle-xmark"></i> 3D Rigging & Advanced VFX</li>
+                        </ul>
+                    </div>
+                    <div class="pkg-footer">
+                        <button class="btn-pkg-select" data-package="Animator Pro" id="btn-select-pro">Select Package</button>
+                    </div>
+                </div>
+
+                <!-- Package 3: Studio Master -->
+                <div class="package-card" id="pkg-master">
+                    <div class="pkg-header">
+                        <div class="pkg-icon-box"><i class="fa-solid fa-bezier-curve"></i></div>
+                        <h3 class="pkg-name">Studio Master Class</h3>
+                        <div class="pkg-price">$799<span>/ project</span></div>
+                    </div>
+                    <div class="pkg-body">
+                        <ul class="pkg-features">
+                            <li><i class="fa-solid fa-circle-check"></i> Unlimited Complex Photo Composites</li>
+                            <li><i class="fa-solid fa-circle-check"></i> 2D/3D Animation (Up to 60s)</li>
+                            <li><i class="fa-solid fa-circle-check"></i> High-End VFX & Compositing</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Custom Storyboarding & Scripting</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Dedicated Art Director Support</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Super-Fast 48-Hour Turnaround</li>
+                        </ul>
+                    </div>
+                    <div class="pkg-footer">
+                        <button class="btn-pkg-select" data-package="Studio Master" id="btn-select-master">Select Package</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Previous Works Section -->
+    <section id="works" class="works-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Portfolio</span>
+                <h2 class="section-title">Showcase of Previous Works</h2>
+                <p class="section-desc">Take a look at the artistic precision and creative flow we bring to our clients' requests.</p>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="filter-controls" id="filter-controls">
+                <button class="btn-filter active" data-filter="all" id="filter-all">All Projects</button>
+                <button class="btn-filter" data-filter="photoshop" id="filter-photoshop">Photoshop & Art</button>
+                <button class="btn-filter" data-filter="animation" id="filter-animation">Animation & Motion</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid" id="portfolio-grid">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item" data-category="photoshop" id="work-item-1">
+                    <div class="portfolio-img-wrapper">
+                        <img src="file:///C:/Users/Darshan%20N/.gemini/antigravity-ide/brain/ada7c928-94ed-45b1-b506-cce187f350f9/photoshop_sample_1781766434254.png" alt="Lightbulb Island Photo Manipulation">
+                        <div class="portfolio-hover">
+                            <span class="item-category">Photoshop Manipulation</span>
+                            <h4 class="item-title">Lightbulb Island</h4>
+                            <p class="item-description">A surreal concept digital photo montage representing bright green ideas.</p>
+                            <button class="btn-view-work" data-img="file:///C:/Users/Darshan%20N/.gemini/antigravity-ide/brain/ada7c928-94ed-45b1-b506-cce187f350f9/photoshop_sample_1781766434254.png" data-title="Lightbulb Island" data-desc="A beautiful digital manipulation combining high-resolution photo plates with painting layers to depict a miniature ecosystem inside a classic lightbulb. Perfect showcase of lighting and atmospheric matching."><i class="fa-solid fa-magnifying-glass-plus"></i> Zoom In</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item" data-category="animation" id="work-item-2">
+                    <div class="portfolio-img-wrapper">
+                        <img src="file:///C:/Users/Darshan%20N/.gemini/antigravity-ide/brain/ada7c928-94ed-45b1-b506-cce187f350f9/animation_sample_1781766450593.png" alt="Robot Studio Character Animation">
+                        <div class="portfolio-hover">
+                            <span class="item-category">2D Character Animation</span>
+                            <h4 class="item-title">RoboArtist Workshop</h4>
+                            <p class="item-description">Fluid frame-by-frame 2D animation overlay showing a robot painting.</p>
+                            <button class="btn-view-work" data-img="file:///C:/Users/Darshan%20N/.gemini/antigravity-ide/brain/ada7c928-94ed-45b1-b506-cce187f350f9/animation_sample_1781766450593.png" data-title="RoboArtist Workshop" data-desc="An illustration background crafted for a short animated promo loop. Developed using character keyframing and frame-by-frame drawing for natural, organic movements."><i class="fa-solid fa-magnifying-glass-plus"></i> Zoom In</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item" data-category="animation" id="work-item-3">
+                    <div class="portfolio-img-wrapper">
+                        <img src="file:///C:/Users/Darshan%20N/.gemini/antigravity-ide/brain/ada7c928-94ed-45b1-b506-cce187f350f9/vfx_sample_1781766465602.png" alt="Futuristic Quantum Portal VFX">
+                        <div class="portfolio-hover">
+                            <span class="item-category">VFX & 3D Design</span>
+                            <h4 class="item-title">Quantum Portal Lab</h4>
+                            <p class="item-description">Futuristic visual effects showing swirling particles and holograms.</p>
+                            <button class="btn-view-work" data-img="file:///C:/Users/Darshan%20N/.gemini/antigravity-ide/brain/ada7c928-94ed-45b1-b506-cce187f350f9/vfx_sample_1781766465602.png" data-title="Quantum Portal Lab" data-desc="A cinematic VFX scene modeling a high-tech experimental portal. Utilizes complex particle emitters, volumetric smoke simulation, and color-tuned environment maps."><i class="fa-solid fa-magnifying-glass-plus"></i> Zoom In</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section">
+        <div class="section-container">
+            <div class="booking-card">
+                <div class="booking-grid">
+                    <!-- Left: Booking Info -->
+                    <div class="booking-info">
+                        <div class="booking-info-content">
+                            <h3>Let's Create Magic</h3>
+                            <p>Reserve a custom slot at our Photoshop & Animation Centre. Fill out the form and our leading artist will review your concept within 24 hours.</p>
+                            
+                            <ul class="contact-details-list">
+                                <li>
+                                    <div class="icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+                                    <div>
+                                        <strong>Location</strong>
+                                        <span>742 Creative Avenue, Suite 100, Pixel City</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="icon-circle"><i class="fa-solid fa-phone"></i></div>
+                                    <div>
+                                        <strong>Phone Support</strong>
+                                        <span>+1 (800) 555-AURA</span>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="icon-circle"><i class="fa-solid fa-envelope"></i></div>
+                                    <div>
+                                        <strong>Email Desk</strong>
+                                        <span>hello@aurastudio.com</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Right: Booking Form -->
+                    <div class="booking-form-wrapper">
+                        <h3>Book Your Package</h3>
+                        <form id="bookingForm" class="booking-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bookingName">Full Name</label>
+                                    <input type="text" id="bookingName" name="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bookingEmail">Email Address</label>
+                                    <input type="email" id="bookingEmail" name="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bookingPackage">Select Service Package</label>
+                                    <select id="bookingPackage" name="package" required>
+                                        <option value="" disabled selected>Choose a package...</option>
+                                        <option value="Photoshop Starter">Creative Photo Starter - $149</option>
+                                        <option value="Animator Pro">Motion & Animator Pro - $399</option>
+                                        <option value="Studio Master">Studio Master Class - $799</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bookingDate">Preferred Date</label>
+                                    <input type="date" id="bookingDate" name="date" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="bookingMessage">Project Concept & Brief</label>
+                                <textarea id="bookingMessage" name="message" rows="4" placeholder="Describe the style, character models, reference materials, or Photoshop composition goals you have..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn-submit" id="btn-submit-booking">
+                                Confirm & Book Project <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div id="lightbox" class="lightbox-modal">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <div class="lightbox-content-box">
+            <img class="lightbox-img" id="lightbox-img" src="" alt="">
+            <div class="lightbox-caption">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Feedback Modal -->
+    <div id="success-modal" class="success-modal">
+        <div class="success-modal-content">
+            <div class="success-icon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>Booking Received!</h2>
+            <p>Your session details have been recorded. Our creative team will get back to you with layout concepts in the next 24 hours at your email address.</p>
+            <div class="summary-box">
+                <p><strong>Package:</strong> <span id="summary-package">-</span></p>
+                <p><strong>Scheduled Date:</strong> <span id="summary-date">-</span></p>
+            </div>
+            <button class="btn-success-close" id="btn-success-close">Return to Site</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="logo-brand">
+                    <div class="logo-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <span class="logo-text">AURA<span>STUDIO</span></span>
+                </div>
+                <p class="footer-desc">Professional photo compositing and animation craft studio. Making pixel magic daily.</p>
+            </div>
+            <div class="footer-right">
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                <p class="copyright">&copy; 2026 Aura Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
